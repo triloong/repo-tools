@@ -272,7 +272,7 @@ handle_repo() {
     local ext=".xz"
     dest_dir="dist-files/${repo_url##*/}"
     mkdir -p "$dest_dir"
-    download_repo "$repo_url" "$suites" "$components" "$archs" "$dest_dir" "$ext"
+    download_repo "$repo_url" "$suites" "$components" "$archs source" "$dest_dir" "$ext"
 
     for suite in $suites; do
         for component in $components; do

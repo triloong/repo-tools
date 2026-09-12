@@ -267,7 +267,7 @@ handle_repo() {
     local repo_url="$1"
     local suites="$2"
     local is_ref="$3"
-    local components="main debian-installer"
+    local components="main debian-installer contrib"
     local archs="amd64 arm64"
     local ext=".xz"
     dest_dir="dist-files/${repo_url##*/}"
